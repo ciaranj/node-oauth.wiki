@@ -1,4 +1,4 @@
 Welcome to the node-oauth wiki!
 [[Example usage example for Tweeting with Twitter]]
-[[Home]]
 [[Interacting with Twitter]]
+[[Interacting with Google]]
