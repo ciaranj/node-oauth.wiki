@@ -5,3 +5,4 @@ Wrapper script for command line usage: [[http://tanepiper.com/a-little-nodejs-tw
 [[Example usage example for Tweeting with Twitter]]
 [[Interacting with Twitter]]
 [[Interacting with Google]]
+[[Full working example for interacting with Google]]
