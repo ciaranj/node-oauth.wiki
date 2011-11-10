@@ -6,3 +6,4 @@ Wrapper script for command line usage: [[http://tanepiper.com/a-little-nodejs-tw
 [[Interacting with Twitter]]
 [[Interacting with Google]]
 [[Full working example for interacting with Google]]
+"Twitter example for getting friends/following":http://github.com/daithiw44/Lungo-WS-Node-oAuth
