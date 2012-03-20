@@ -1,3 +1,4 @@
+```javascript
     var sys= require('sys');
     var OAuth= require('oauth').OAuth;
     
@@ -14,4 +15,5 @@
        sys.puts('requestoken results: ' + sys.inspect(results))
        sys.puts("Requesting access token")
      }
-    }) 
+    });
+```
