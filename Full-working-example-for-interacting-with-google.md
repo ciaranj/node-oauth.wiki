@@ -1,3 +1,4 @@
+```javascript
 	var sys = require('sys');
 	var OAuth = require('oauth').OAuth;
 
@@ -62,3 +63,4 @@
 			}
 		});
 	}
+```
