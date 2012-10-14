@@ -5,7 +5,7 @@ As always construct the oauth client.
 bc. var OAuth= require('oauth').OAuth;
 oa= new OAuth("https://twitter.com/oauth/request_token",
                  "https://twitter.com/oauth/access_token", 
-                 consumer_key, consume_secret, 
+                 consumer_key, consumer_secret, 
                  "1.0A", "http://localhost:3000/oauth/callback", "HMAC-SHA1");
 </code></pre>
 
