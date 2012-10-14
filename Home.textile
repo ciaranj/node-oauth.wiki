@@ -1,6 +1,6 @@
 Welcome to the node-oauth wiki!
 
-Wrapper script for command line usage: [[http://tanepiper.com/a-little-nodejs-twitter-oauth-script]]
+Wrapper script for command line usage: [[https://gist.github.com/575303]]
 
 [[Example usage example for Tweeting with Twitter]]
 [[Interacting with Twitter]]
