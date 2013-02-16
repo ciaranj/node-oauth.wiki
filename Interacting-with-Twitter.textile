@@ -2,7 +2,7 @@ There are two common ways to interact with the twitter API, streaming and non-st
 
 As always construct the oauth client.
 <pre><code>var sys = require('sys');
-bc. var OAuth= require('oauth').OAuth;
+var OAuth= require('oauth').OAuth;
 oa = new OAuth("https://twitter.com/oauth/request_token",
                  "https://twitter.com/oauth/access_token", 
                  consumer_key, consumer_secret, 
