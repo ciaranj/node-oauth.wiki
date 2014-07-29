@@ -1,5 +1,5 @@
 ```javascript
-	var sys = require('sys');
+	var sys = require('util');
 	var OAuth = require('oauth').OAuth;
 
 	var oa = new OAuth("https://www.google.com/accounts/OAuthGetRequestToken",
