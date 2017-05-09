@@ -15,7 +15,7 @@ Then get hold of a valid access token + access token secret as per the normal ch
 var access_token_secret = 'PnNNSN234FMSdLQdvvDLy67dpaALies';</code></pre>
 
 Then the usual (non-streaming way is to pass a callback function to the relevant client method, e.g:
-<pre><code>oa.get("http://api.twitter.com/1/statuses/retweeted_by_me.json", access_token, access_token_secret, function(error, data) {
+<pre><code>oa.get("https://api.twitter.com/1.1/statuses/retweets_of_me.json", access_token, access_token_secret, function(error, data) {
   console.log(sys.inspect(data));
 });
 </code></pre>
